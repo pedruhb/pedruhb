@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+  <style>
+    .mono { font-family: 'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; }
+    .line { opacity: 0; animation: show 0.4s ease forwards; }
+    .l1 { animation-delay: 0.3s; }
+    .l2 { animation-delay: 1.1s; }
+    .l3 { animation-delay: 1.9s; }
+    .l4 { animation-delay: 2.7s; }
+    .l5 { animation-delay: 3.5s; }
+    .cursor { animation: blink 1s step-end infinite; animation-delay: 3.9s; opacity: 0; }
+    @keyframes show { to { opacity: 1; } }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+  </style>
+
+  <rect x="0.5" y="0.5" width="899" height="259" rx="14" fill="#282A36" stroke="#44475A"/>
+  <rect x="0.5" y="0.5" width="899" height="36" rx="14" fill="#21222C"/>
+  <rect x="0.5" y="22" width="899" height="15" fill="#21222C"/>
+  <circle cx="24" cy="18" r="6" fill="#FF5555"/>
+  <circle cx="44" cy="18" r="6" fill="#F1FA8C"/>
+  <circle cx="64" cy="18" r="6" fill="#50FA7B"/>
+  <text x="450" y="23" text-anchor="middle" class="mono" font-size="13" fill="#6272A4">pedruhb@homelab: ~</text>
+
+  <g class="mono" font-size="17">
+    <text x="28" y="76" class="line l1"><tspan fill="#50FA7B">pedruhb@homelab</tspan><tspan fill="#F8F8F2">:</tspan><tspan fill="#BD93F9">~</tspan><tspan fill="#F8F8F2">$ whoami</tspan></text>
+    <text x="28" y="108" class="line l2" font-size="26" font-weight="700" fill="#F8F8F2">Pedro Henrique</text>
+    <text x="28" y="138" class="line l3" fill="#8BE9FD">Engenheiro de Software · dev autônomo desde 2021</text>
+    <text x="28" y="176" class="line l4"><tspan fill="#50FA7B">pedruhb@homelab</tspan><tspan fill="#F8F8F2">:</tspan><tspan fill="#BD93F9">~</tspan><tspan fill="#F8F8F2">$ cat stack.txt</tspan></text>
+    <text x="28" y="206" class="line l5" fill="#FFB86C">back-end <tspan fill="#6272A4">·</tspan> <tspan fill="#FF79C6">infra &amp; virtualização</tspan> <tspan fill="#6272A4">·</tspan> <tspan fill="#F1FA8C">automação residencial</tspan> <tspan fill="#6272A4">·</tspan> <tspan fill="#8BE9FD">IA</tspan></text>
+    <text x="28" y="238" class="line l5"><tspan fill="#50FA7B">pedruhb@homelab</tspan><tspan fill="#F8F8F2">:</tspan><tspan fill="#BD93F9">~</tspan><tspan fill="#F8F8F2">$ </tspan></text>
+    <rect x="202" y="224" width="10" height="18" fill="#F8F8F2" class="cursor"/>
+  </g>
+</svg>
